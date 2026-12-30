@@ -2,7 +2,7 @@
   path = fv3/atmos_cubed_sphere
   url = https://github.com/hafs-community/GFDL_atmos_cubed_sphere
 # branch = support/HAFS
-  branch = feature/hafsv2p3p1_sync
+  branch = feature/hafsv2p3p1_baseline
 [submodule "ccpp/framework"]
   path = ccpp/framework
   url = https://github.com/NCAR/ccpp-framework
@@ -11,12 +11,12 @@
   path = ccpp/physics
   url = https://github.com/hafs-community/ccpp-physics
 # branch = support/HAFS
-  branch = feature/hafsv2p3p1_sync
+  branch = feature/hafsv2p3p1_baseline
 [submodule "upp"]
   path = upp
   url = https://github.com/hafs-community/UPP
 # branch = support/HAFS
-  branch = feature/hafsv2p3p1_sync
+  branch = feature/hafsv2p3p1_baseline
 [submodule "mpas/MPAS-Model"]
   path = mpas/MPAS-Model
   url = https://github.com/ufs-community/MPAS-Model.git
